@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: "<a href='https://chsharrison.wordpress.com/' target='_blank'>Biophysical Ocean Modeling Lab</a>."
+subtitle: "Postdoctoral Scholar | Oceanography | Climate and Marine Ecosystem Modeling | <a href='https://chsharrison.wordpress.com/'>Biophysical Ocean Modeling Lab</a>"
 
 
 profile:
@@ -22,13 +22,28 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 5  # leave blank to include all the blog posts
 ---
-I graduated with a PhD in Oceanography from Louisiana State University in August 2026. For my PhD, I studied the impacts of solar climate intervention strategies, particularly, Stratospheric Aerosol Injection or SAI, on global coral reefs and other marine ecosystems. My overarching goal with my research is to generate policy relevant research on climate intervention to inform scenario design and decision making.
+I am a Postdoctoral Scholar at Louisiana State University, where I completed my PhD in Oceanography in August 2026. My research focuses on the impacts of climate change and solar climate intervention, particularly Stratospheric Aerosol Injection (SAI), on marine ecosystems and coral reefs.
 
-I am currently working on developing a predictive model incorporating both heat and light stress data to improve projections of bleaching under model simulations of climate change and intervention. To build this model, I am using Bayesian Hierarchical Model and a machine learning ensemble method (Boosted Regression Trees).
+I currently lead the execution of a $150,000 research project funded by the Environmental Defense Fund's Solar Radiation Modification Research Program. I designed the project and led the proposal writing, working with PI Dr. Cheryl S. Harrison and collaborator Dr. Thomas Oliver (NOAA). We are developing a predictive model of coral bleaching that incorporates both heat and light stress using field observations, satellite data, Bayesian hierarchical modeling and machine learning.
 
-I have a masters in physical oceanography from Cochin University of Science and Technology and completed my thesis research at the Indian National Centre for Ocean Information Services. My work was on understanding the nature of marine heatwaves in the Arabian Sea region.
+My broader goal is to generate policy-relevant research to inform climate intervention scenario design and decision-making. I completed my master's research on marine heatwaves in the Arabian Sea at the Indian National Centre for Ocean Information Services.
 
-Our manuscript, *Impacts of Stratospheric Aerosol Injection on Coral Reefs Vary with Timing and Intensity of Implementation*, has been **accepted for publication in Earth's Future (2026)**. <a href="https://doi.org/10.22541/essoar.176599087.79155141/v2" target="_blank" rel="noopener noreferrer" style="color: #145a9c; background-color: #eaf4ff; padding: 0.12em 0.35em; border-radius: 0.25em; font-weight: 600; text-decoration: underline;">Read the preprint</a>.
+**I am actively seeking research and postdoctoral opportunities beginning in Spring 2027**, particularly in climate and ocean modeling, marine ecosystems and climate risk assessment.
+
+[Research projects]({{ '/projects/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }}) · [Download full CV (PDF)]({{ '/assets/pdf/Gouri_Anil_CV_latest.pdf' | relative_url }}) · [Email me](mailto:gourianiln@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=091Div0AAAAJ)
+
+### Find me at AGU26
+
+**Poster GC21L-0948:** An Observation-Based Model to Predict Coral Bleaching from Both Heat and Light Stress to Assess Impacts of Stratospheric Aerosol Injection
+
+- Tuesday, 8 December 2026, 08:30 to 12:00 PST
+- Moscone Center, San Francisco, Halls ABC (Poster Hall)
+- Session GC21L: Solar Radiation Modification Impacts Across Ocean, Earth, and Human Systems: Insights from Observations and Models II Poster
+- Abstract ID: 2090399
+
+I am also serving as an early career convener for the Solar Radiation Modification Impacts session.
+
+Our manuscript, *Impacts of Stratospheric Aerosol Injection on Coral Reefs Vary with Timing and Intensity of Implementation*, has been **accepted for publication in Earth's Future (2026)**. [Read the preprint](https://doi.org/10.22541/essoar.176599087.79155141/v2).
 
 ### A little about my background
 

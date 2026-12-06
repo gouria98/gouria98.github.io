@@ -35,6 +35,6 @@ Our manuscript, *Impacts of Stratospheric Aerosol Injection on Coral Reefs Vary 
 I grew up by a river in Kerala, India, where seasonal flooding was a part of our everyday lives. Living so close to water made the connections between weather, rivers, and communities tangible to me from an early age. Those experiences helped inspire my interest in climate science and oceanography, and they continue to shape my motivation to understand how a changing climate affects ecosystems and the people who depend on them.
 
 <figure class="mx-auto my-3" style="max-width: 460px;">
-  <img src="{{ '/assets/img/100_1757.JPG' | relative_url }}" alt="Me standing in floodwater near my childhood home in Kerala, India" class="img-fluid rounded" loading="lazy" width="460" style="height: auto; width: 100%;">
-  <figcaption class="caption text-center">Growing up by a river in Kerala, where seasonal flooding was part of life.</figcaption>
+  <img src="{{ '/assets/img/100_1757.JPG' | relative_url }}" alt="Me at age 14, standing outside my home in Kerala, India, after monsoon flooding" class="img-fluid rounded" loading="lazy" width="460" style="height: auto; width: 100%;">
+  <figcaption class="caption text-center">Me at age 14, standing outside my home after monsoon flooding.</figcaption>
 </figure>

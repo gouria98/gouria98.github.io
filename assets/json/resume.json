@@ -1,7 +1,7 @@
 {
   "Basics": {
     "name": "Gouri Anil",
-    "label": "Postdoctoral Scholar",
+    "label": "PhD Candidate",
     "email": "gourianiln@gmail.com"
   },
   "education": [
@@ -36,7 +36,7 @@
       "position": "Postdoctoral Scholar",
       "startDate": "2026-09",
       "endDate": "2027-04",
-      "summary": "Short-term appointment through April 2027 to execute the Environmental Defense Fund Solar Radiation Modification Research Program grant. I designed the project and led the proposal writing."
+      "summary": "Short-term appointment (scheduled through April 2027) to complete deliverables for the Environmental Defense Fund (EDF) Solar Radiation Modification Research Program grant, which I designed, wrote, and lead."
     },
     {
       "name": "Louisiana State University",
@@ -52,14 +52,14 @@
     },
     {
       "name": "Indian National Centre for Ocean Information Services (INCOIS)",
-      "position": "Graduate Researcher : Marine Heatwaves in the Arabian Sea",
+      "position": "Graduate Researcher — Marine Heatwaves in the Arabian Sea",
       "startDate": "2020-12",
       "endDate": "2021-06",
       "summary": "Advisor: Dr. Abhisek Chatterjee. Assessed historical marine heatwaves, global teleconnections, and potential impacts on cyclogenesis in the Arabian Sea."
     },
     {
       "name": "Indian Institute of Technology Bombay",
-      "position": "Undergraduate Research Fellow : X-ray Data Analysis of Centaurus X-3",
+      "position": "Undergraduate Research Fellow — X-ray Data Analysis of Centaurus X-3",
       "startDate": "2018-05",
       "endDate": "2018-07",
       "summary": "Advisor: Dr. Varun Bhalerao. Used NASA HEASoft to analyze X-ray data from the pulsar Centaurus X-3."
@@ -69,11 +69,7 @@
     {
       "title": "Travel Award to attend the 16th Geoengineering Model Intercomparison Project Meeting",
       "location": "Tokyo, Japan",
-      "date": "2026-03"
-    },
-    {
-      "title": "NCAR High-Performance Computing Large Allocation for Climate Intervention Simulations",
-      "date": "2025-09"
+      "date": "2025"
     },
     {
       "title": "Travel Award to attend the 2025 Degrees Global Forum",
@@ -106,59 +102,43 @@
     {
       "name": "Programming",
       "keywords": [
-        "Python (xarray, NumPy, Pandas, Matplotlib, Cartopy, Jupyter Notebooks)",
-        "R",
-        "CDO",
-        "NCO"
+        "Python",
+        "R"
       ]
     },
     {
-      "name": "Modeling & Analysis",
+      "name": "Climate & Ocean Data Tools",
       "keywords": [
-        "CESM2",
-        "Quantile Delta Mapping",
-        "Bayesian hierarchical modeling",
-        "Extreme Gradient Boosting",
-        "Satellite data analysis",
-        "NCAR high-performance computing",
-        "Linux"
+        "xarray",
+        "netCDF",
+        "CDO",
+        "geopandas",
+        "matplotlib"
       ]
     },
     {
       "name": "Spatial Tools",
       "keywords": [
-        "QGIS",
-        "shapefiles",
-        "GeoTIFFs"
+        "QGIS"
       ]
     }
   ],
   "teaching": [
     {
-      "position": "Teaching Assistant : Gulf of Mexico",
+      "position": "Teaching Assistant — Gulf of Mexico",
       "institution": "Louisiana State University",
       "dates": "Spring 2026",
       "role": "Teaching Assistant and Guest Lecturer"
     },
     {
-      "position": "Teaching Assistant : Introduction to Oceanography",
+      "position": "Teaching Assistant — Introduction to Oceanography",
       "institution": "Louisiana State University",
       "dates": "Fall 2024"
     },
     {
-      "position": "Teaching Assistant : Introduction to Oceanography",
+      "position": "Teaching Assistant — Introduction to Oceanography",
       "institution": "Louisiana State University",
       "dates": "Fall 2023"
-    }
-  ],
-  "projects": [
-    {
-      "name": "EDF Solar Radiation Modification Research Program (2026, $150,000)",
-      "description": "Preventing Coral Bleaching Through SAI: An Observation-Based Model to Predict Coral Bleaching from Both Heat and Light Stress to Assess Impacts of Stratospheric Aerosol Injection",
-      "highlights": [
-        "Project Designer, Lead Proposal Writer, and Executing Lead Personnel",
-        "PI: Dr. Cheryl S. Harrison; Collaborator: Dr. Thomas Oliver (NOAA)"
-      ]
     }
   ]
 }

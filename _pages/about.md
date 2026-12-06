@@ -24,7 +24,7 @@ latest_posts:
 ---
 I am a Postdoctoral Scholar at Louisiana State University, where I completed my PhD in Oceanography in August 2026. My research focuses on the impacts of climate change and solar climate intervention, particularly Stratospheric Aerosol Injection (SAI), on marine ecosystems and coral reefs.
 
-I currently lead the execution of a $150,000 research project funded by the Environmental Defense Fund's Solar Radiation Modification Research Program. I designed the project and led the proposal writing, working with PI Dr. Cheryl S. Harrison and collaborator Dr. Thomas Oliver (NOAA). We are developing a predictive model of coral bleaching that incorporates both heat and light stress using field observations, satellite data, Bayesian hierarchical modeling and machine learning.
+I currently lead the execution of a research project funded by the Environmental Defense Fund's Solar Radiation Modification Research Program. I designed the project and led the proposal writing, working with PI Dr. Cheryl S. Harrison and collaborator Dr. Thomas Oliver (NOAA). We are developing a predictive model of coral bleaching that incorporates both heat and light stress using field observations, satellite data, Bayesian hierarchical modeling and machine learning.
 
 My broader goal is to generate policy-relevant research to inform climate intervention scenario design and decision-making. I completed my master's research on marine heatwaves in the Arabian Sea at the Indian National Centre for Ocean Information Services.
 

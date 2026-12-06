@@ -6,7 +6,7 @@ date: 2026-12-06
 
 I completed my PhD in Oceanography at Louisiana State University in August 2026 and began a postdoctoral appointment in September. This summer, I presented my coral reef research at the International Coral Reef Symposium in New Zealand.
 
-I am now leading the execution of a $150,000 project funded by the Environmental Defense Fund's Solar Radiation Modification Research Program, developing an observation-based model of coral bleaching from heat and light stress.
+I am now leading the execution of a project funded by the Environmental Defense Fund's Solar Radiation Modification Research Program, developing an observation-based model of coral bleaching from heat and light stress.
 
 Our first-author study on the timing and intensity of stratospheric aerosol injection and coral reefs has been accepted for publication in *Earth's Future*. [Read the preprint](https://doi.org/10.22541/essoar.176599087.79155141/v2).
 

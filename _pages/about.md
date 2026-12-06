@@ -28,4 +28,4 @@ I am currently working on developing a predictive model incorporating both heat 
 
 I have a masters in physical oceanography from Cochin University of Science and Technology and completed my thesis research at the Indian National Centre for Ocean Information Services. My work was on understanding the nature of marine heatwaves in the Arabian Sea region.
 
-Here is a preprint of our accepted manuscript on potential impacts of three different climate intervention scenarios on coral reefs: https://essopenarchive.org/doi/full/10.22541/essoar.176599087.79155141/v2
+Here is a <a href="https://essopenarchive.org/doi/full/10.22541/essoar.176599087.79155141/v2" target="_blank" rel="noopener noreferrer">preprint of our accepted manuscript</a> on the potential impacts of three different climate intervention scenarios on coral reefs.

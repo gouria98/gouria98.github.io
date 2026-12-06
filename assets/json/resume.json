@@ -4,15 +4,14 @@
     "label": "PhD Candidate",
     "email": "gourianiln@gmail.com"
   },
-
   "education": [
     {
       "institution": "Louisiana State University",
       "location": "Baton Rouge, Louisiana",
-      "studyType": "PhD Candidate, Oceanography & Coastal Sciences",
-      "startDate": "2022",
-      "endDate": "2026",
-      "score": "CGPA: 4.18"
+      "studyType": "PhD in Oceanography",
+      "startDate": "2022-08",
+      "endDate": "2026-08",
+      "score": "CGPA: 4.147 (4.3 scale)"
     },
     {
       "institution": "Cochin University of Science and Technology",
@@ -31,30 +30,43 @@
       "score": "CGPA: 9.43"
     }
   ],
-
   "work": [
     {
       "name": "Louisiana State University",
-      "position": "PhD Candidate — Impacts of Stratospheric Aerosol Injection on Marine Ecosystems with a focus on Coral Reefs",
-      "startDate": "2022",
-      "endDate": ""
+      "position": "Postdoctoral Scholar",
+      "startDate": "2026-09",
+      "endDate": "2027-04",
+      "summary": "Short-term appointment (scheduled through April 2027) to complete deliverables for the Environmental Defense Fund (EDF) Solar Radiation Modification Research Program grant, which I designed, wrote, and lead."
     },
     {
-      "name": "INCOIS — Indian National Centre for Ocean Information Systems",
+      "name": "Louisiana State University",
+      "position": "Graduate Research Assistant",
+      "startDate": "2022-08",
+      "endDate": "2026-08",
+      "summary": "Advisor: Dr. Cheryl S. Harrison. Dissertation: Stratospheric Aerosol Injection (SAI) and Marine Ecosystems: Impacts with Emphasis on Coral Reefs",
+      "highlights": [
+        "Developed Bayesian hierarchical and machine learning models to predict coral bleaching from heat and light stress.",
+        "Projected global marine climate exposure under SAI using the Climate Risk Index for Biodiversity (CRIB).",
+        "Analyzed CESM simulations of SAI with varying start dates and temperature targets to assess coral reef thermal stress and ocean acidification."
+      ]
+    },
+    {
+      "name": "Indian National Centre for Ocean Information Services (INCOIS)",
       "position": "Graduate Researcher — Marine Heatwaves in the Arabian Sea",
-      "startDate": "2020",
-      "endDate": "2021"
+      "startDate": "2020-12",
+      "endDate": "2021-06",
+      "summary": "Advisor: Dr. Abhisek Chatterjee. Assessed historical marine heatwaves, global teleconnections, and potential impacts on cyclogenesis in the Arabian Sea."
     },
     {
-      "name": "Indian Institute of Technology",
-      "position": "Undergraduate Summer Research Fellow — X-Ray Analysis of Centaurus X-3",
-      "startDate": "2018",
-      "endDate": "2018"
+      "name": "Indian Institute of Technology Bombay",
+      "position": "Undergraduate Research Fellow — X-ray Data Analysis of Centaurus X-3",
+      "startDate": "2018-05",
+      "endDate": "2018-07",
+      "summary": "Advisor: Dr. Varun Bhalerao. Used NASA HEASoft to analyze X-ray data from the pulsar Centaurus X-3."
     }
   ],
-
   "awards": [
-      {
+    {
       "title": "Travel Award to attend the 16th Geoengineering Model Intercomparison Project Meeting",
       "location": "Tokyo, Japan",
       "date": "2025"
@@ -64,7 +76,7 @@
       "location": "South Africa",
       "date": "2025"
     },
-        {
+    {
       "title": "Graduate Student Organization Travel Award",
       "date": "2024"
     },
@@ -86,39 +98,47 @@
       "date": "2018"
     }
   ],
-
   "skills": [
     {
       "name": "Programming",
-      "keywords": ["Python", "R"]
+      "keywords": [
+        "Python",
+        "R"
+      ]
     },
     {
       "name": "Climate & Ocean Data Tools",
-      "keywords": ["xarray", "netCDF", "CDO", "geopandas", "matplotlib"]
+      "keywords": [
+        "xarray",
+        "netCDF",
+        "CDO",
+        "geopandas",
+        "matplotlib"
+      ]
     },
     {
       "name": "Spatial Tools",
-      "keywords": ["QGIS"]
+      "keywords": [
+        "QGIS"
+      ]
     }
   ],
-
   "teaching": [
     {
-     "position": "Teaching Assistant — Gulf of Mexico",
-     "institution": "Louisiana State University",
-     "dates": "Spring 2026",
-     "role": "Teaching Assistant and Guest Lecturer"
-  },
-   {
-     "position": "Teaching Assistant — Introduction to Oceanography",
-     "institution": "Louisiana State University",
-     "dates": "Fall 2024"
-   },
-  {
-     "position": "Teaching Assistant — Introduction to Oceanography",
-     "institution": "Louisiana State University",
-     "dates": "Fall 2023"
-  }
-]
-
+      "position": "Teaching Assistant — Gulf of Mexico",
+      "institution": "Louisiana State University",
+      "dates": "Spring 2026",
+      "role": "Teaching Assistant and Guest Lecturer"
+    },
+    {
+      "position": "Teaching Assistant — Introduction to Oceanography",
+      "institution": "Louisiana State University",
+      "dates": "Fall 2024"
+    },
+    {
+      "position": "Teaching Assistant — Introduction to Oceanography",
+      "institution": "Louisiana State University",
+      "dates": "Fall 2023"
+    }
+  ]
 }

@@ -28,7 +28,7 @@ I am currently working on developing a predictive model incorporating both heat 
 
 I have a masters in physical oceanography from Cochin University of Science and Technology and completed my thesis research at the Indian National Centre for Ocean Information Services. My work was on understanding the nature of marine heatwaves in the Arabian Sea region.
 
-Our manuscript, *Impacts of Stratospheric Aerosol Injection on Coral Reefs Vary with Timing and Intensity of Implementation*, has been **accepted for publication in Earth's Future (2026)**. <a href="https://doi.org/10.22541/essoar.176599087.79155141/v2" target="_blank" rel="noopener noreferrer" style="color: #145a9c; background-color: #eaf4ff; padding: 0.12em 0.35em; border-radius: 0.25em; font-weight: 600; text-decoration: underline;">Read the preprint</a>.
+Our paper, *Impacts of Stratospheric Aerosol Injection on Coral Reefs Vary with Timing and Intensity of Implementation*, is now **published in Earth's Future (2026)**. <a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025EF007951?af=R" target="_blank" rel="noopener noreferrer" style="color: #145a9c; background-color: #eaf4ff; padding: 0.12em 0.35em; border-radius: 0.25em; font-weight: 600; text-decoration: underline;">Read the published paper</a>.
 
 ### A little about my background
 

@@ -46,7 +46,15 @@
   {% endif %}
 
   <!-- Entry bib key -->
-  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}">
+  {% assign first_author = entry.author_array | first %}
+  <div id="{{ entry.key }}" class="{% if site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}"
+    {% if entry.type == 'article' %}
+      data-publication-article="true"
+      data-publication-year="{{ entry.year | escape }}"
+      data-publication-first-author="{% if site.scholar.last_name contains first_author.last and site.scholar.first_name contains first_author.first %}true{% else %}false{% endif %}"
+      {% if entry.doi %}data-publication-doi="{{ entry.doi | escape }}"{% endif %}
+    {% endif %}
+  >
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
     <!-- Author -->
@@ -254,6 +262,9 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
+    {% if entry.type == 'article' and entry.doi %}
+      <p class="small mb-1" data-crossref-citations hidden style="color: var(--global-theme-color);"></p>
+    {% endif %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}

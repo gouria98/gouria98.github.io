@@ -6,15 +6,6 @@
   const articles = Array.from(document.querySelectorAll(".publications [data-publication-article]"));
   if (!articles.length) return;
   const byId = (id) => document.getElementById(id);
-  byId("publication-count").textContent = articles.length;
-  byId("publication-first-author").textContent = articles.filter((article) => article.dataset.publicationFirstAuthor === "true").length;
-  const years = articles.map((article) => Number(article.dataset.publicationYear)).filter((year) => Number.isInteger(year) && year > 1900);
-  if (years.length) {
-    const latestYear = Math.max(...years);
-    byId("publication-recent-count").textContent = years.filter((year) => year === latestYear).length;
-    byId("publication-recent-label").textContent = "Published in " + latestYear;
-  }
-
   const cacheKey = "publication-crossref-v1";
   const maxAge = 6 * 60 * 60 * 1000;
   let cache = {};
